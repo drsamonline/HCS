@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="HCS — CHCE — Holistic Compression Sources: the reference compressor sources the CHCE engines are built from." width="100%">
+  <img src="assets/readme/card.svg" alt="HCS: CHCE - Holistic Compression Sources: the reference compressor sources the CHCE engines are built from." width="100%">
 </p>
 <!-- visual:end -->
 
