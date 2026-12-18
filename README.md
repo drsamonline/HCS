@@ -76,126 +76,127 @@ Grouped by role in a CHCE pipeline.
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `xz` | LZMA2 reference implementation | 0BSD / LGPL-2.1 | `TBD` |
-| `lzma` | LZMA SDK (raw codec) | Public Domain | `TBD` |
-| `7z` | 7-Zip SDK — PPMd + LZMA | Public Domain | `TBD` |
-| `brotli` | Static dictionary + context-modeled coder | MIT | `TBD` |
-| `fse` | FiniteStateEntropy + Huff0 (rANS/Huffman reference) | BSD-3 | `TBD` |
-| `ryg_rans` | Minimal rANS reference (Charles Bloom) | Public Domain | `TBD` |
+| `xz` | LZMA2 reference implementation | 0BSD / LGPL-2.1 | `d3e650e63c110e830fd5391e7f8b45df0b91d3da` |
+| `lzma` | LZMA SDK (raw codec) | Public Domain | `copy` |
+| `7z` | 7-Zip SDK — PPMd + LZMA | Public Domain | `copy` |
+| `brotli` | Static dictionary + context-modeled coder | MIT | `028fb5a23661f123017c060daa546b55cf4bde29` |
+| `fse` | FiniteStateEntropy + Huff0 (rANS/Huffman reference) | BSD-3 | `9f30e0918f87bd835fa040d922a208d7b219e50b` |
+| `ryg_rans` | Minimal rANS reference (Charles Bloom) | Public Domain | `c9d162d996fd600315af9ae8eb89d832576cb32d` |
 
 ### 🔗 LZ / Match-Finder Backends
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `srep` | Long-range block-hash matcher | Public Domain | `TBD` |
-| `zstd` | Speed/ratio spectrum backend | BSD-3 / GPLv2 | `TBD` |
-| `lz4` | Fast baseline backend | BSD-2 | `TBD` |
-| `lzham` | LZMA-class alternative | MIT | `TBD` |
-| `freearc-c` | LZMA, PPMd, Tornado, GRZip bundle | varies | `TBD` |
-| `freearc-main` | FreeArc (original) | mixed | `TBD` |
-| `FA-master` | FreeArc Next (reference only — incomplete C++) | mixed | `TBD` |
+| `srep` | Long-range block-hash matcher | Public Domain | `copy` |
+| `zstd` | Speed/ratio spectrum backend | BSD-3 / GPLv2 | `copy` |
+| `lz4` | Fast baseline backend | BSD-2 | `aa4647fad575d01a874aaaadcdbe8e6a40e072f5` |
+| `lzham` | LZMA-class alternative | MIT | `d379b1f9121e2197881c61cfc4713c78848bdfe7` |
+| `freearc-c` | LZMA, PPMd, Tornado, GRZip bundle | varies | `copy` |
+| `freearc-main` | FreeArc (original) | mixed | `copy` |
+| `FA-master` | FreeArc Next (reference only — incomplete C++) | mixed | `d56aeb4e6231a73f3715d5d9adbe8ce5a26cb055` |
 
 ### 🧠 Context-Mixing Backends (Ratio Ceiling — pure algorithm)
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `zpaq` | ZPAQ CM engine (`libzpaq`) | Public Domain | `TBD` |
-| `zpaqfranz` | Maintained ZPAQ fork, robust CLI | PD / GPL | `TBD` |
-| `paq8px` | Highest-ratio non-neural CM | GPL-2.0 | `TBD` |
-| `LPAQ9` | Lightweight PAQ variant | Public Domain | `TBD` |
-| `omnizip-zpaq` | Rust CM (`omnizip-rs`) — reference | verify | `TBD` |
+| `zpaq` | ZPAQ CM engine (`libzpaq`) | Public Domain | `9ab539f644e364f0d92e2918b90ce2534c75653f` |
+| `zpaqfranz` | Maintained ZPAQ fork, robust CLI | PD / GPL | `c16ce5b667379208e3cae67e60051e12834fc40b` |
+| `paq8px` | Highest-ratio non-neural CM | GPL-2.0 | `c84f576fc2c522194cd320743708652a154daf6b` |
+| `LPAQ9` | Lightweight PAQ variant | Public Domain | `copy` |
+| `omnizip-zpaq` | Rust CM (`omnizip-rs`) — reference | verify | `ae3a229fe96380280170e6be67de8d4f6193b1a9` |
 
 ### 🔄 BWT Backends
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `libbsc` | BWT + LCP + ANS | Apache-2.0 | `TBD` |
-| `bzip3` | Modern BWT successor to bzip2 | Apache-2.0 | `TBD` |
+| `libbsc` | BWT + LCP + ANS | Apache-2.0 | `4d823bc57ca1ae6d39a74b244646ee545ff0dcea` |
+| `bzip3` | Modern BWT successor to bzip2 | Apache-2.0 | `2f82d62cc29a46ddc20824e3a0e5067e3ff5b36e` |
 
 ### 🔢 Numeric / Structured Data
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `pcodec` | Quantile-based numeric compressor | Apache-2.0 | `TBD` |
-| `bitshuffle` | Bit-transpose for typed arrays | MIT | `TBD` |
+| `pcodec` | Quantile-based numeric compressor | Apache-2.0 | `a9a2f8ec9361b9537cd12573162c1070bc7d9609` |
+| `bitshuffle` | Bit-transpose for typed arrays | MIT | `copy` |
 
 ### ⚡ Fast / Asymmetric Codecs
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `zxc` | Ultra-fast decode, better than LZ4 | MIT (verify) | `TBD` |
-| `density` | Ultra-fast LZ, near-memory-bandwidth decode | BSD-2 | `TBD` |
-| `csc` | LZMA-inspired fast LZ codec | MIT (verify) | `TBD` |
-| `lizard` | LZ4 fork with moderate-ratio tier | BSD-2 | `TBD` |
-| `brieflz` | Tiny LZ77 for constrained targets | zlib | `TBD` |
-| `snappy` | Google fast codec (benchmark baseline) | BSD-3 | `TBD` |
-| `lzo` | Classic fast codec (kernel/embedded) | GPL / commercial | `TBD` |
+| `zxc` | Ultra-fast decode, better than LZ4 | MIT (verify) | `2be60193a2c218a48182a4ae06b45e0864b7cd1b` |
+| `density` | Ultra-fast LZ, near-memory-bandwidth decode | BSD-2 | `58938943bb0dfd85b186551a3d1d36cc286f9c1d` |
+| `csc` | LZMA-inspired fast LZ codec | MIT (verify) | `unvendored` |
+| `lizard` | LZ4 fork with moderate-ratio tier | BSD-2 | `d3becc7e80d3eb01147c2f63bed2e23fac533f19` |
+| `brieflz` | Tiny LZ77 for constrained targets | zlib | `ad89acf4186adca8ad8c27c4ab376a49ae233cd0` |
+| `snappy` | Google fast codec (benchmark baseline) | BSD-3 | `946606459314e55d029c85f9a8c46f8809467f0f` |
+| `lzo` | Classic fast codec (kernel/embedded) | GPL / commercial | `copy` |
 
 ### 🧹 Preprocessors
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `parmar` | Subword tokenization for text | verify | `TBD` |
-| `shoco` | Short-string compressor | MIT | `TBD` |
-| `smaz` | Very-short-string compressor | BSD-3 | `TBD` |
+| `parmar` | Subword tokenization for text | verify | `copy` |
+| `shoco` | Short-string compressor | MIT | `7c92fa9c4161ea97da90cc78e38cfb18476ba882` |
+| `smaz` | Very-short-string compressor | BSD-3 | `2f625846a775501fb69456567409a8b12f10ea25` |
 
 ### 🖼️ Recompressors (Format-Aware)
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `preflate` | DEFLATE recompressor (C++) | Apache-2.0 | `TBD` |
-| `preflate-rs` | DEFLATE recompressor (Rust) | Apache-2.0 | `TBD` |
-| `precomp-cpp` | Legacy Precomp (reference) | Apache-2.0 | `TBD` |
-| `packJPG` | JPEG recompressor ⚠ **LGPL-3** | LGPL-3 | `TBD` |
-| `aqueous` | Recompression archive (~20 format families) | MIT-0 / PD | `TBD` |
-| `rhefo` | MIME-aware file optimizer | MIT | `TBD` |
-| `zopfli` | Iterative Deflate optimizer | Apache-2.0 | `TBD` |
-| `advancecomp` | Archive recompressor (gzip/PNG/ZIP) | GPL-3 | `TBD` |
+| `preflate` | DEFLATE recompressor (C++) | Apache-2.0 | `copy` |
+| `preflate-rs` | DEFLATE recompressor (Rust) | Apache-2.0 | `copy` |
+| `precomp-cpp` | Legacy Precomp (reference) | Apache-2.0 | `copy` |
+| `packJPG` | JPEG recompressor ⚠ **LGPL-3** | LGPL-3 | `copy` |
+| `aqueous` | Recompression archive (~20 format families) | MIT-0 / PD | `f6367b24f0dbe36b772b4c0e69dc89d45812849c` |
+| `rhefo` | MIME-aware file optimizer | MIT | `b53d8d68812dec2c26fa08befa57370426100248` |
+| `zopfli` | Iterative Deflate optimizer | Apache-2.0 | `copy` |
+| `advancecomp` | Archive recompressor (gzip/PNG/ZIP) | GPL-3 | `copy` |
 
 ### 🧱 Fast Deflate (Encoder Path)
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `zlib-ng` | Fast, standards-compliant Deflate | zlib | `TBD` |
-| `libdeflate` | Fast Deflate (encoder + decoder) | MIT | `TBD` |
+| `zlib-ng` | Fast, standards-compliant Deflate | zlib | `copy` |
+| `libdeflate` | Fast Deflate (encoder + decoder) | MIT | `92e6a0db9fa848d742f9eb286c92afc60f2c3dda` |
 
 ### 📦 Executable Packers
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `upx` | Classic executable packer | GPL-2.0 | `TBD` |
-| `zelf` | Modern ELF packer (x86_64, AArch64) | verify | `TBD` |
+| `upx` | Classic executable packer | GPL-2.0 | `af76ac24544d0039b4634cbf791647a61b4adde4` |
+| `zelf` | Modern ELF packer (x86_64, AArch64) | verify | `963ae4a68bced6833bfbd62543bdc5fcd3a866a8` |
 
 ### 🪶 Embedded / Low-Memory
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `tamp` | Low-memory DEFLATE-inspired | MIT | `TBD` |
-| `heatshrink` | Minimal LZSS for RT/embedded | ISC | `TBD` |
+| `tamp` | Low-memory DEFLATE-inspired | MIT | `5279e7cf2322eb0a5f85acb9ca6de6d1b77561ea` |
+| `heatshrink` | Minimal LZSS for RT/embedded | ISC | `7d419e1fa4830d0b919b9b6a91fe2fb786cf3280` |
 
 ### 📚 Discovery / Reference Lists
 
 | Source | Role | License | Pin |
 |---|---|---|---|
-| `awesome-compopt` | Compression tool catalog | CC / MIT | `TBD` |
-| `awesome-cpp` | C++ library list (compression section) | CC / MIT | `TBD` |
+| `awesome-compopt` | Compression tool catalog | CC / MIT | `dddeb18b94f52f95d85774d6810641ca71575e72` |
+| `awesome-cpp` | C++ library list (compression section) | CC / MIT | `21a0c11074ccaad8f65dfb119c671d2ec5ecaa96` |
 
 ### 🧪 Additional / Experimental
 
 | Source | Notes | License | Pin |
 |---|---|---|---|
-| `BARF` | Experimental backend | verify | `TBD` |
-| `BBB` | Experimental backend | verify | `TBD` |
-| `FLZP` | Experimental LZ family | verify | `TBD` |
-| `FPAQF2` | PAQ-family derivative | verify | `TBD` |
-| `SR3A` | Experimental | verify | `TBD` |
+| `BARF` | Experimental backend | verify | `copy` |
+| `BBB` | Experimental backend | verify | `copy` |
+| `FLZP` | Experimental LZ family | verify | `copy` |
+| `FPAQF2` | PAQ-family derivative | verify | `copy` |
+| `SR3A` | Experimental | verify | `copy` |
 
 > "verify" = the licence needs confirming against the source's own file before
 > integration. `LICENSES/sources/` now holds the notice that ships with each
 > source, and `LICENSES/README.md` shows it beside the identifier `SOURCES`
 > claims, so confirming means reading one file and recording the result in this
-> table — see [Known gaps](#known-gaps). `TBD` in the pin column is replaced by a
-> commit SHA the first time the source is built against.
+> table — see [Known gaps](#known-gaps). The pin column repeats the `pin` from
+> `SOURCES`: a commit SHA for a submodule, `copy` for a copied tree, or
+> `unvendored` for a source not in `old/` yet.
 
 ---
 
